@@ -120,7 +120,7 @@ function LineChart({ dates, series, youName, peers, valueKey, invertY, yTicks, t
               <div key={r.name} style={{ display: "flex", alignItems: "center", gap: 5, fontWeight: r.name === youName ? 700 : 400 }}>
                 <span style={{ width: 8, height: 8, borderRadius: 2, background: r.color, flexShrink: 0 }} />
                 <span style={{ flex: 1, whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
-                  {r.name.split(" ")[0]} {r.name === youName ? "(you)" : ""}
+                  {r.name} {r.name === youName ? "(you)" : ""}
                 </span>
                 <span style={{ fontVariantNumeric: "tabular-nums" }}>
                   {invertY ? `#${r.v}` : r.v}
@@ -134,7 +134,7 @@ function LineChart({ dates, series, youName, peers, valueKey, invertY, yTicks, t
       <div style={{ display: "flex", flexWrap: "wrap", gap: "4px 12px", marginTop: 8 }}>
         <LegendItem color={INK} label="You" bold />
         {peers.map((s) => (
-          <LegendItem key={s.name} color={s.color} label={s.name.split(" ")[0]} />
+          <LegendItem key={s.name} color={s.color} label={s.name} />
         ))}
         {ghosts.length > 0 && <LegendItem color={GHOST} label={`+${ghosts.length} others`} />}
       </div>

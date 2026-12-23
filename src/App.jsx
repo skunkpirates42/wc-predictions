@@ -57,10 +57,13 @@ function liveTime(live) {
 }
 
 
+function savedParticipantName() {
+  const savedName = localStorage.getItem("wc_user");
+  return PARTICIPANTS.some((p) => p.name === savedName) ? savedName : null;
+}
+
 export default function App() {
-  const [myName, setMyName] = useState(
-    () => localStorage.getItem("wc_user") || null,
-  );
+  const [myName, setMyName] = useState(savedParticipantName);
   const [tab, setTab] = useState("leaderboard");
   const [boardScope, setBoardScope] = useState("total");
   const [picksRound, setPicksRound] = useState("r32");
@@ -818,7 +821,7 @@ export default function App() {
           </div>
 
           <p style={{ fontSize: 11, color: "#aaa", marginTop: 16 }}>
-            Organized by Juan Moreno & Irving Osuna, with the Recharge ERGs. ⚽
+            Organized by Juan M. & Irving, with the Recharge ERGs. ⚽
           </p>
         </div>
       )}

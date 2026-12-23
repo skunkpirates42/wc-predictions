@@ -97,8 +97,8 @@ export default function PlayerDrawer({ player, me, results, groupStandings, onCl
             {showCompare && (
               <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr', gap: 4, marginBottom: 6 }}>
                 <div style={{ fontSize: 11, color: '#888' }}>Match</div>
-                <div style={{ fontSize: 11, color: '#888', textAlign: 'center' }}>{player.name.split(' ')[0]}</div>
-                <div style={{ fontSize: 11, color: '#888', textAlign: 'center' }}>{me.name.split(' ')[0]} (you)</div>
+                <div style={{ fontSize: 11, color: '#888', textAlign: 'center' }}>{player.name}</div>
+                <div style={{ fontSize: 11, color: '#888', textAlign: 'center' }}>{me.name} (you)</div>
               </div>
             )}
             {bracketMatches.map((m, i) => {
@@ -164,8 +164,8 @@ export default function PlayerDrawer({ player, me, results, groupStandings, onCl
             {showCompare && (
               <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr', gap: 4, marginBottom: 6 }}>
                 <div style={{ fontSize: 11, color: '#888' }}>Match</div>
-                <div style={{ fontSize: 11, color: '#888', textAlign: 'center' }}>{player.name.split(' ')[0]}</div>
-                <div style={{ fontSize: 11, color: '#888', textAlign: 'center' }}>{me.name.split(' ')[0]} (you)</div>
+                <div style={{ fontSize: 11, color: '#888', textAlign: 'center' }}>{player.name}</div>
+                <div style={{ fontSize: 11, color: '#888', textAlign: 'center' }}>{me.name} (you)</div>
               </div>
             )}
             {[
@@ -235,8 +235,8 @@ export default function PlayerDrawer({ player, me, results, groupStandings, onCl
                 <div key={L} style={s.groupCard}>
                   <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr', gap: 4, marginBottom: 4 }}>
                     <div style={s.groupHead}>Group {L}</div>
-                    <div style={{ fontSize: 11, color: '#888', textAlign: 'center' }}>{player.name.split(' ')[0]}</div>
-                    <div style={{ fontSize: 11, color: '#888', textAlign: 'center' }}>{me.name.split(' ')[0]} (you)</div>
+                    <div style={{ fontSize: 11, color: '#888', textAlign: 'center' }}>{player.name}</div>
+                    <div style={{ fontSize: 11, color: '#888', textAlign: 'center' }}>{me.name} (you)</div>
                   </div>
                   {[0, 1, 2, 3].map((i) => {
                     const pt = picks?.[i];
