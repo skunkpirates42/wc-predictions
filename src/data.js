@@ -116,7 +116,7 @@ export const FLAGS = {
 // Either may be null when a participant didn't play that stage; a group may be absent if not submitted.
 export const PARTICIPANTS = [
   {
-    name: "Peter Ramos",
+    name: "Peter",
     picks: {
       final: "Spain",
       thirdPlace: "France",
@@ -139,7 +139,7 @@ export const PARTICIPANTS = [
     },
   },
   {
-    name: "Rodrigo Lopetegui",
+    name: "Rodrigo",
     picks: {
       final: "Argentina",
       thirdPlace: "France",
@@ -162,7 +162,7 @@ export const PARTICIPANTS = [
     },
   },
   {
-    name: "Luke Eisenbraun",
+    name: "Luke",
     picks: {
       final: "Argentina",
       thirdPlace: "England",
@@ -187,7 +187,7 @@ export const PARTICIPANTS = [
     },
   },
   {
-    name: "Prasu Chakraborty",
+    name: "Prasu",
     picks: {
       final: "Spain",
       thirdPlace: "France",
@@ -212,7 +212,7 @@ export const PARTICIPANTS = [
     },
   },
   {
-    name: "Ola Oladunjoye",
+    name: "Ola",
     picks: {
       r32: ["Brazil", "Germany", "Netherlands", "Norway", "France", "Mexico", "England", "Belgium", "USA", "Spain", "Croatia", "Switzerland", "Egypt", "Argentina", "Ghana"],
       r16: ["Spain", "USA", "Argentina", "Colombia", "England", "Norway", "Morocco", "France"],
@@ -233,7 +233,7 @@ export const PARTICIPANTS = [
     },
   },
   {
-    name: "Martin Fontes",
+    name: "Martin",
     picks: {
       r32: ["Japan", "Germany", "Netherlands", "Norway", "France", "Mexico", "England", "Belgium", "USA", "Spain", "Croatia", "Switzerland", "Australia", "Argentina", "Colombia"],
       groups: {
@@ -253,7 +253,7 @@ export const PARTICIPANTS = [
     },
   },
   {
-    name: "Jake Walsh",
+    name: "Jake",
     picks: {
       sf: ["France", "Argentina"],
       r32: ["Brazil", "Germany", "Morocco", "Norway", "France", "Mexico", "England", "Senegal", "USA", "Spain", "Portugal", "Switzerland", "Egypt", "Argentina", "Colombia"],
@@ -275,7 +275,7 @@ export const PARTICIPANTS = [
     },
   },
   {
-    name: "James Blair",
+    name: "James",
     picks: {
       final: "Argentina",
       thirdPlace: "England",
@@ -300,7 +300,7 @@ export const PARTICIPANTS = [
     },
   },
   {
-    name: "Juan Sanchez",
+    name: "Juan S.",
     picks: {
       final: "Spain",
       thirdPlace: "France",
@@ -325,7 +325,7 @@ export const PARTICIPANTS = [
     },
   },
   {
-    name: "Zachary Young",
+    name: "Zachary",
     picks: {
       final: "Argentina",
       thirdPlace: "France",
@@ -336,7 +336,7 @@ export const PARTICIPANTS = [
     },
   },
   {
-    name: "Kelly Simer",
+    name: "Kelly",
     picks: {
       final: "Spain",
       thirdPlace: "France",
@@ -361,7 +361,7 @@ export const PARTICIPANTS = [
     },
   },
   {
-    name: "Daniel Woolridge",
+    name: "Daniel",
     picks: {
       final: "Spain",
       thirdPlace: "England",
@@ -385,7 +385,7 @@ export const PARTICIPANTS = [
     },
   },
   {
-    name: "Marko Dordevic",
+    name: "Marko",
     picks: {
       final: "Spain",
       thirdPlace: "France",
@@ -410,7 +410,7 @@ export const PARTICIPANTS = [
     },
   },
   {
-    name: "Jose Delgado",
+    name: "Jose",
     picks: {
       final: "Argentina",
       thirdPlace: "France",
@@ -435,7 +435,7 @@ export const PARTICIPANTS = [
     },
   },
   {
-    name: "Rodney Gelera",
+    name: "Rodney",
     picks: {
       final: "Spain",
       thirdPlace: "France",
@@ -460,7 +460,7 @@ export const PARTICIPANTS = [
     },
   },
   {
-    name: "Caitlan Shumaker",
+    name: "Caitlan",
     picks: {
       final: "Argentina",
       thirdPlace: "England",
@@ -485,7 +485,7 @@ export const PARTICIPANTS = [
     },
   },
   {
-    name: "Irving Osuna",
+    name: "Irving",
     picks: {
       final: "Spain",
       thirdPlace: "France",
@@ -510,7 +510,7 @@ export const PARTICIPANTS = [
     },
   },
   {
-    name: "Cody Barnes",
+    name: "Cody",
     picks: {
       final: "Spain",
       thirdPlace: "England",
@@ -522,7 +522,7 @@ export const PARTICIPANTS = [
     },
   },
   {
-    name: "Ilija Topic",
+    name: "Ilija",
     picks: {
       final: "Spain",
       thirdPlace: "France",
@@ -547,7 +547,7 @@ export const PARTICIPANTS = [
     },
   },
   {
-    name: "Juan Moreno",
+    name: "Juan M.",
     picks: {
       final: "Spain",
       thirdPlace: "France",
@@ -572,7 +572,7 @@ export const PARTICIPANTS = [
     },
   },
   {
-    name: "Aravind Radhakrishnan",
+    name: "Aravind",
     picks: {
       final: "Spain",
       thirdPlace: "France",
@@ -597,7 +597,7 @@ export const PARTICIPANTS = [
     },
   },
   {
-    name: "Bruno Di Bello Baladan",
+    name: "Bruno",
     picks: {
       r32: null,
       groups: {
@@ -617,7 +617,7 @@ export const PARTICIPANTS = [
     },
   },
   {
-    name: "Danielle Davis",
+    name: "Danielle",
     picks: {
       r32: null,
       groups: {
@@ -635,7 +635,7 @@ export const PARTICIPANTS = [
     },
   },
   {
-    name: "David Lexa",
+    name: "David",
     picks: {
       r32: null,
       groups: {
@@ -655,7 +655,7 @@ export const PARTICIPANTS = [
     },
   },
   {
-    name: "Eduardo Mallmann",
+    name: "Eduardo",
     picks: {
       final: "Argentina",
       thirdPlace: "France",
@@ -680,7 +680,7 @@ export const PARTICIPANTS = [
     },
   },
   {
-    name: "Emily Burkholder",
+    name: "Emily",
     picks: {
       final: "Spain",
       thirdPlace: "England",
@@ -702,7 +702,7 @@ export const PARTICIPANTS = [
     },
   },
   {
-    name: "Gia Giambrone",
+    name: "Gia",
     picks: {
       r32: null,
       groups: {
@@ -722,7 +722,7 @@ export const PARTICIPANTS = [
     },
   },
   {
-    name: "Jonathan Mark",
+    name: "Jonathan",
     picks: {
       r32: null,
       groups: {
@@ -742,7 +742,7 @@ export const PARTICIPANTS = [
     },
   },
   {
-    name: "Kobi Umarbekov",
+    name: "Kobi",
     picks: {
       r32: null,
       r16: ["Spain", "Belgium", "Argentina", "Colombia", "England", "Norway", "Morocco", "France"],
@@ -752,7 +752,7 @@ export const PARTICIPANTS = [
     },
   },
   {
-    name: "Vladimir Bankovic",
+    name: "Vladimir",
     picks: {
       final: "Spain",
       thirdPlace: "France",
@@ -760,7 +760,7 @@ export const PARTICIPANTS = [
     },
   },
   {
-    name: "Anmol Dogra",
+    name: "Anmol",
     picks: {
       final: "Argentina",
       thirdPlace: "France",
@@ -769,14 +769,14 @@ export const PARTICIPANTS = [
     },
   },
   {
-    name: "Keith Gordon",
+    name: "Keith",
     picks: {
       qf: ["France", "Spain", "Norway", "Switzerland"],
       r16: ["Portugal", "USA", "Egypt", "Colombia", "England", "Norway", "Morocco", "France"],
     },
   },
   {
-    name: "Colleen Walsh",
+    name: "Colleen",
     picks: {
       final: "Argentina",
       thirdPlace: "England",
@@ -786,7 +786,7 @@ export const PARTICIPANTS = [
     },
   },
   {
-    name: "Lucas Zallio",
+    name: "Lucas",
     picks: {
       final: "Argentina",
       thirdPlace: "France",
@@ -796,7 +796,7 @@ export const PARTICIPANTS = [
     },
   },
   {
-    name: "Kristina Butkovic",
+    name: "Kristina",
     picks: {
       final: "Spain",
       thirdPlace: "France",
@@ -821,7 +821,7 @@ export const PARTICIPANTS = [
     },
   },
   {
-    name: "Miguel Soria",
+    name: "Miguel",
     picks: {
       r32: null,
       groups: {
@@ -830,7 +830,7 @@ export const PARTICIPANTS = [
     },
   },
   {
-    name: "Naz Behroozian",
+    name: "Naz",
     picks: {
       final: "Spain",
       thirdPlace: "France",
@@ -852,7 +852,7 @@ export const PARTICIPANTS = [
     },
   },
   {
-    name: "Raphael Shin",
+    name: "Raphael",
     picks: {
       final: "Spain",
       thirdPlace: "France",
@@ -874,7 +874,7 @@ export const PARTICIPANTS = [
     },
   },
   {
-    name: "Tom Shimmin",
+    name: "Tom",
     picks: {
       r32: null,
       groups: {
@@ -894,7 +894,7 @@ export const PARTICIPANTS = [
     },
   },
   {
-    name: "Logan Davis",
+    name: "Logan",
     picks: {
       final: "Spain",
       thirdPlace: "England",
@@ -910,7 +910,7 @@ export const PARTICIPANTS = [
     },
   },
   {
-    name: "Troy Talifer",
+    name: "Troy",
     picks: {
       final: "Argentina",
       thirdPlace: "France",
